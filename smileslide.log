@@ -1,0 +1,302 @@
+2025-08-01 12:50:56,029 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 12:54:18,602 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 12:58:41,473 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:03:15,250 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:12:26,722 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:19:11,800 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:31:50,460 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:31:50,564 - WARNING - No NDI library found. Using mock mode for testing.
+2025-08-01 13:31:50,570 - ERROR - アプリケーションエラー: 'SmileSlideshowGUI' object has no attribute 'toggle_auto_slideshow'
+2025-08-01 13:32:26,876 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:32:26,963 - WARNING - No NDI library found. Using mock mode for testing.
+2025-08-01 13:32:26,969 - ERROR - アプリケーションエラー: 'SmileSlideshowGUI' object has no attribute 'toggle_auto_slideshow'
+2025-08-01 13:35:33,956 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:35:34,053 - WARNING - No NDI library found. Using mock mode for testing.
+2025-08-01 13:35:55,288 - INFO - Mock NDI stream started: SmileSlide
+2025-08-01 13:41:11,063 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:41:11,157 - WARNING - NDI SDK not found: Could not find module 'Processing.NDI.Lib.x64.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 13:41:11,157 - WARNING - Using mock mode for testing.
+2025-08-01 13:41:23,170 - INFO - Mock NDI stream started: SmileSlide
+2025-08-01 13:47:04,051 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:47:04,154 - WARNING - NDI SDK not found: Could not find module 'Processing.NDI.Lib.x64.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 13:47:04,154 - WARNING - Using mock mode for testing.
+2025-08-01 13:47:12,321 - INFO - Mock NDI stream started: SmileSlide
+2025-08-01 13:59:06,342 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 13:59:06,445 - INFO - Initializing streaming protocols...
+2025-08-01 13:59:06,446 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 13:59:06,446 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 13:59:06,446 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 13:59:06,446 - INFO - Shared Memory protocol initialized successfully
+2025-08-01 13:59:06,446 - INFO - Available protocols: shared_memory
+2025-08-01 13:59:06,452 - ERROR - アプリケーションエラー: 'SmileSlideshowGUI' object has no attribute 'toggle_streaming'
+2025-08-01 14:01:03,521 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 14:01:03,614 - INFO - Initializing streaming protocols...
+2025-08-01 14:01:03,615 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:01:03,615 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:01:03,615 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:01:03,615 - INFO - Shared Memory protocol initialized successfully
+2025-08-01 14:01:03,615 - INFO - Available protocols: shared_memory
+2025-08-01 14:01:34,899 - INFO - Enabled shared_memory protocol
+2025-08-01 14:01:34,900 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:01:34,900 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:01:36,966 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:01:36,966 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:01:38,297 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:01:38,298 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:01:39,313 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:01:39,313 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:01:39,616 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:01:39,617 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:01:40,983 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:01:40,983 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:01:48,519 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:01:48,519 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:01:58,498 - INFO - Disabled shared_memory protocol
+2025-08-01 14:02:01,480 - INFO - Enabled shared_memory protocol
+2025-08-01 14:02:01,481 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:02:01,481 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:02:03,483 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:02:03,483 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:02:06,281 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:02:06,282 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:02:07,637 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:02:07,638 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:02:08,718 - ERROR - Failed to create shared memory: No module named 'win32api'
+2025-08-01 14:02:08,718 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:02:09,465 - INFO - Disabled shared_memory protocol
+2025-08-01 14:03:31,363 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 14:03:31,461 - INFO - Initializing streaming protocols...
+2025-08-01 14:03:31,462 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:03:31,462 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:03:31,462 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:03:31,462 - INFO - Shared Memory protocol initialized successfully
+2025-08-01 14:03:31,462 - INFO - Available protocols: shared_memory
+2025-08-01 14:06:01,036 - INFO - Enabled shared_memory protocol
+2025-08-01 14:06:01,042 - ERROR - Failed to create shared memory: module 'win32file' has no attribute 'CreateFileMapping'
+2025-08-01 14:06:01,042 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:06:44,400 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 14:06:44,497 - INFO - Initializing streaming protocols...
+2025-08-01 14:06:44,497 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:06:44,497 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:06:44,498 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:06:44,502 - INFO - Shared Memory protocol initialized successfully
+2025-08-01 14:06:44,503 - INFO - Available protocols: shared_memory
+2025-08-01 14:06:50,938 - INFO - Enabled shared_memory protocol
+2025-08-01 14:06:50,939 - ERROR - Failed to create shared memory: module 'win32file' has no attribute 'CreateFileMapping'
+2025-08-01 14:06:50,939 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:07:36,625 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 14:07:36,734 - INFO - Initializing streaming protocols...
+2025-08-01 14:07:36,735 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:07:36,735 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:07:36,735 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:07:36,741 - INFO - Shared Memory protocol initialized successfully
+2025-08-01 14:07:36,741 - INFO - Available protocols: shared_memory
+2025-08-01 14:08:18,744 - INFO - Enabled shared_memory protocol
+2025-08-01 14:08:18,744 - ERROR - Failed to create shared memory: module 'win32file' has no attribute 'CreateFileMapping'
+2025-08-01 14:08:18,744 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:15:08,744 - INFO - すべての依存関係が正常にインストールされています
+2025-08-01 14:15:08,844 - INFO - Initializing streaming protocols...
+2025-08-01 14:15:08,845 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:15:08,845 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:15:08,845 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-01 14:15:08,846 - INFO - Shared Memory protocol initialized successfully
+2025-08-01 14:15:08,846 - INFO - Available protocols: shared_memory
+2025-08-01 14:15:48,649 - INFO - Enabled shared_memory protocol
+2025-08-01 14:15:48,650 - ERROR - Failed to create shared memory: Failed to create shared memory
+2025-08-01 14:15:48,651 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:15:49,712 - ERROR - Failed to create shared memory: Failed to create shared memory
+2025-08-01 14:15:49,713 - ERROR - Failed to start any streaming protocol
+2025-08-01 14:15:51,136 - INFO - Disabled shared_memory protocol
+2025-08-01 14:15:54,263 - INFO - Enabled shared_memory protocol
+2025-08-03 00:23:34,918 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:23:35,420 - INFO - Initializing streaming protocols...
+2025-08-03 00:23:35,420 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:23:35,420 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:23:35,421 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:23:35,421 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:23:35,421 - INFO - Available protocols: shared_memory
+2025-08-03 00:29:33,197 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:29:33,300 - INFO - Initializing streaming protocols...
+2025-08-03 00:29:33,301 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:29:33,301 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:29:33,301 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:29:33,302 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:29:33,302 - INFO - Available protocols: shared_memory
+2025-08-03 00:29:47,171 - INFO - Enabled shared_memory protocol
+2025-08-03 00:29:47,173 - ERROR - Failed to create shared memory: Failed to create shared memory
+2025-08-03 00:29:47,173 - ERROR - Failed to start any streaming protocol
+2025-08-03 00:31:43,866 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:31:43,962 - INFO - Initializing streaming protocols...
+2025-08-03 00:31:43,963 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:31:43,963 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:31:43,963 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:31:43,964 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:31:43,964 - INFO - Available protocols: shared_memory
+2025-08-03 00:34:51,093 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:34:51,193 - INFO - Initializing streaming protocols...
+2025-08-03 00:34:51,194 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:34:51,194 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:34:51,194 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:34:51,194 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:34:51,194 - INFO - Available protocols: shared_memory
+2025-08-03 00:40:21,404 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:40:21,516 - INFO - Initializing streaming protocols...
+2025-08-03 00:40:21,517 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:40:21,517 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:40:21,517 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:40:21,517 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:40:21,517 - INFO - Available protocols: shared_memory
+2025-08-03 00:44:25,440 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:44:25,546 - INFO - Initializing streaming protocols...
+2025-08-03 00:44:25,547 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:44:25,547 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:44:25,570 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:44:25,570 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:44:25,571 - INFO - Available protocols: shared_memory
+2025-08-03 00:49:05,384 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:49:05,493 - INFO - Initializing streaming protocols...
+2025-08-03 00:49:05,494 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:49:05,494 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:49:05,494 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:49:05,494 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:49:05,494 - INFO - Available protocols: shared_memory
+2025-08-03 00:56:43,785 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 00:56:43,890 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
+2025-08-03 00:56:43,890 - INFO - Initializing streaming protocols...
+2025-08-03 00:56:43,891 - WARNING - Spout SDK not found: Could not find module 'SpoutLibrary.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:56:43,891 - WARNING - Syphon SDK not found: Could not find module 'SyphonServer.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:56:43,891 - WARNING - DirectShow SDK not found: Could not find module 'DirectShowStream.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-08-03 00:56:43,892 - INFO - Shared Memory protocol initialized successfully
+2025-08-03 00:56:43,892 - INFO - Available protocols: shared_memory
+2025-08-03 01:04:42,276 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 01:04:42,375 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
+2025-08-03 01:04:42,951 - ERROR - アプリケーションエラー: 'SmileSlideshowGUI' object has no attribute 'stop_realtime_analysis'
+2025-08-03 01:09:34,173 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 01:09:34,278 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
+2025-08-03 01:09:34,845 - ERROR - アプリケーションエラー: 'SmileSlideshowGUI' object has no attribute 'stop_realtime_analysis'
+2025-08-03 01:14:01,959 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 01:14:02,059 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
+2025-08-03 01:32:03,380 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 01:32:03,480 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
+2025-08-03 01:34:13,151 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 01:34:13,257 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
+2025-08-03 01:46:48,187 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1039).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:48,350 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1042).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:48,541 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1047).jpg): invalid vector subscript
+2025-08-03 01:46:49,210 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1063).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:49,420 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1068).jpg): invalid vector subscript
+2025-08-03 01:46:50,855 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (118).png): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:51,292 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1189).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:52,215 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1202).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:52,336 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (112).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:53,007 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1215).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:53,557 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1136).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:54,029 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1236).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:54,580 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (124).png): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:54,968 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1244).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:56,659 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1265).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:56,809 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1189).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:56,933 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1192).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:58,001 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1202).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:58,154 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (129).png): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:58,432 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1215).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:59,687 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1236).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:46:59,877 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (124).png): invalid vector subscript
+2025-08-03 01:47:00,075 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1244).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:00,468 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1257).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:00,900 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1265).jpg): invalid vector subscript
+2025-08-03 01:47:01,684 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1354).jpg): invalid vector subscript
+2025-08-03 01:47:02,656 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1375).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:03,501 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1388).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:03,604 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1309).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:03,967 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1396).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:04,513 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1401).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:05,424 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1414).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:05,681 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1354).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:05,821 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1422).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:06,373 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1435).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:06,545 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (144).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:06,833 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1443).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:07,075 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1448).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:07,896 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (146).png): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:08,312 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1388).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:08,608 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1396).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:09,158 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1401).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:11,060 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1493).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:11,682 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1414).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:12,588 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1427).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:13,381 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1435).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:13,948 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (144).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:14,391 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1443).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:15,399 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (146).png): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:15,585 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1464).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:15,847 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1561).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:17,029 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (149).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:17,213 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1493).jpg): invalid vector subscript
+2025-08-03 01:47:17,838 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1598).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:18,137 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (160).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:18,268 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1503).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:18,577 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1609).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:19,338 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1520).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:19,799 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1618).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:20,657 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1627).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:20,992 - ERROR - 笑顔検出エラー (E:/I2T Recognition Dataset/Humans/Humans1\1 (1631).jpg): OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\objdetect\src\cascadedetect.hpp:46: error: (-215:Assertion failed) 0 <= scaleIdx && scaleIdx < (int)scaleData->size() in function 'cv::FeatureEvaluator::getScaleData'
+
+2025-08-03 01:47:52,265 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 01:47:52,364 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
+2025-08-03 01:50:09,315 - INFO - すべての依存関係が正常にインストールされています
+2025-08-03 01:50:09,418 - INFO - Custom smile cascade loaded from: haarcascade_smile.xml
